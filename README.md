@@ -74,11 +74,11 @@ I believe the best way to learn software engineering is to build, test, debug, a
 
 ### FRAMEWORKS & INTERFACES
 
-<img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,threejs,flutter,nodejs,express,tailwindcss&theme=dark" alt="Frameworks and interfaces" />
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,threejs,flutter,nodejs,tailwindcss&theme=dark" alt="Frameworks and interfaces" />
 
 ### DATA & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,supabase,docker,git,linux&theme=dark" alt="Databases and development tools" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,supabase,docker,git,linux&theme=dark" alt="Databases and development tools" />
 
 </div>
 
