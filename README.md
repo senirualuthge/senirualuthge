@@ -70,25 +70,30 @@ I believe the best way to learn software engineering is to build, test, debug, a
 
 ### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,dart,php,cs,html&theme=dark" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,php,swift,html,css&theme=dark" alt="Programming languages" />
 
 ### FRAMEWORKS & INTERFACES
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,threejs,flutter,nodejs,dotnet&theme=dark" alt="Frameworks and interfaces" />
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,threejs,flutter,nodejs,express,tailwindcss&theme=dark" alt="Frameworks and interfaces" />
 
 ### DATA & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,docker,git,linux&theme=dark" alt="Databases and development tools" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,supabase,docker,git,linux&theme=dark" alt="Databases and development tools" />
 
 </div>
 
-**Additional technologies of interest**
+**Also working with**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
 ---
 
