@@ -3,28 +3,28 @@
 <text x="28" y="38" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Languages across public repositories</text>
 <text x="28" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">Swift</text>
 <rect x="150" y="64" width="540" height="12" rx="6" fill="#30363D"/>
-<rect x="150" y="64" width="177.7" height="12" rx="6" fill="#F05138"/>
-<text x="772" y="74" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">32.9%</text>
+<rect x="150" y="64" width="168.4" height="12" rx="6" fill="#F05138"/>
+<text x="772" y="74" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">31.2%</text>
 <text x="28" y="102" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">PHP</text>
 <rect x="150" y="92" width="540" height="12" rx="6" fill="#30363D"/>
-<rect x="150" y="92" width="137.6" height="12" rx="6" fill="#4F5D95"/>
-<text x="772" y="102" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">25.5%</text>
-<text x="28" y="130" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">JavaScript</text>
+<rect x="150" y="92" width="130.3" height="12" rx="6" fill="#4F5D95"/>
+<text x="772" y="102" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">24.1%</text>
+<text x="28" y="130" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">HTML</text>
 <rect x="150" y="120" width="540" height="12" rx="6" fill="#30363D"/>
-<rect x="150" y="120" width="94.3" height="12" rx="6" fill="#f1e05a"/>
-<text x="772" y="130" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">17.5%</text>
-<text x="28" y="158" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">HTML</text>
+<rect x="150" y="120" width="103.9" height="12" rx="6" fill="#e34c26"/>
+<text x="772" y="130" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">19.2%</text>
+<text x="28" y="158" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">JavaScript</text>
 <rect x="150" y="148" width="540" height="12" rx="6" fill="#30363D"/>
-<rect x="150" y="148" width="82.9" height="12" rx="6" fill="#e34c26"/>
-<text x="772" y="158" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">15.4%</text>
+<rect x="150" y="148" width="91.2" height="12" rx="6" fill="#f1e05a"/>
+<text x="772" y="158" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">16.9%</text>
 <text x="28" y="186" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">CSS</text>
 <rect x="150" y="176" width="540" height="12" rx="6" fill="#30363D"/>
-<rect x="150" y="176" width="41.0" height="12" rx="6" fill="#663399"/>
-<text x="772" y="186" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">7.6%</text>
+<rect x="150" y="176" width="40.0" height="12" rx="6" fill="#663399"/>
+<text x="772" y="186" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">7.4%</text>
 <text x="28" y="214" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">Hack</text>
 <rect x="150" y="204" width="540" height="12" rx="6" fill="#30363D"/>
 <rect x="150" y="204" width="6.0" height="12" rx="6" fill="#878787"/>
-<text x="772" y="214" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">0.6%</text>
+<text x="772" y="214" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8B949E">0.5%</text>
 <text x="28" y="242" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#FFFFFF">Python</text>
 <rect x="150" y="232" width="540" height="12" rx="6" fill="#30363D"/>
 <rect x="150" y="232" width="6.0" height="12" rx="6" fill="#3572A5"/>
