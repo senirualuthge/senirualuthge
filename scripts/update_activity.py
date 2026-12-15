@@ -14,9 +14,9 @@ query($login:String!){ user(login:$login){
     totalCommitContributions totalPullRequestContributions totalIssueContributions
     contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
   }
-  repositories(ownerAffiliations:OWNER, isFork:false, privacy:PUBLIC, first:100){
+  repositories(ownerAffiliations:OWNER, isFork:false, first:100){
     totalCount
-    nodes{ languages(first:10, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } }
+    nodes{ isPrivate languages(first:10, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } }
   }
 }}"""
 
@@ -88,7 +88,8 @@ def activity_svg(u):
 
 def languages_svg(u):
     totals, colors = {}, {}
-    for repo in u["repositories"]["nodes"]:
+    repos = u["repositories"]["nodes"]
+    for repo in repos:
         for e in repo["languages"]["edges"]:
             n = e["node"]["name"]
             totals[n] = totals.get(n, 0) + e["size"]
@@ -96,9 +97,12 @@ def languages_svg(u):
     top = sorted(totals.items(), key=lambda kv: -kv[1])[:10]
     s = sum(v for _, v in top) or 1
     W, H = 800, 60 + 28 * len(top) + 20
+    private_count = sum(1 for r in repos if r.get("isPrivate"))
+    scope = f"{len(repos)} repos ({private_count} private)" if private_count else f"{len(repos)} public repos"
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Language breakdown">',
            f'<rect width="{W}" height="{H}" rx="12" fill="{BG}" stroke="{LINE}"/>',
-           f'<text x="28" y="38" {FONT} font-size="16" font-weight="700" fill="{INK}">Languages across public repositories</text>']
+           f'<text x="28" y="38" {FONT} font-size="16" font-weight="700" fill="{INK}">Languages across repositories</text>',
+           f'<text x="{W-28}" y="38" text-anchor="end" {FONT} font-size="12" fill="{MUTE}">{escape(scope)}</text>']
     for i, (name, v) in enumerate(top):
         y = 62 + i * 28
         pct = v / s * 100

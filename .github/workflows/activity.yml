@@ -27,7 +27,9 @@ jobs:
       - name: Generate SVGs
         run: python scripts/update_activity.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Use a PAT with `repo` scope to include private repos in the language breakdown.
+          # Falls back to GITHUB_TOKEN (public repos only) if the secret is not set.
+          GITHUB_TOKEN: ${{ secrets.LANGUAGE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_USER: senirualuthge
       - name: Commit if changed
         run: |

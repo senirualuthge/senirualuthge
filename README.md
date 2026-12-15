@@ -119,7 +119,7 @@ I believe the best way to learn software engineering is to build, test, debug, a
 
 <br/><br/>
 
-<img width="100%" src="assets/languages.svg" alt="Language breakdown across public repositories" />
+<img width="100%" src="assets/languages.svg" alt="Language breakdown across repositories" />
 
 </div>
 
