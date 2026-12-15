@@ -124,17 +124,7 @@ I believe the best way to learn software engineering is to build, test, debug, a
 </div>
 
 ---
-## 05 / Dev Card
-
-<div align="center">
-
-<a href="https://daily.dev/seniru_a"><img src="https://api.daily.dev/devcards/v2/oLLL9ZZnItQYc4jGm2RMr.png?type=default&r=ysy" width="356" alt="Seniru's Dev Card"/></a>
-
-</div>
-
----
-
-## 06 / Connect
+## 05 / Connect
 
 <div align="center">
 
