@@ -1,24 +1,3 @@
-
-  SENIRU ALUTHGE — GITHUB PROFILE README
-  Repository: senirualuthge/senirualuthge
-
-  BANNER SETUP:
-  Upload your custom banner to assets/profile-banner.png.
-  Then uncomment the banner image below.
- 
-  PROJECT SCREENSHOTS:
-  Add genuine screenshots to assets/projects/ and update the image paths.
-
-
-<div align="center">
-
- Uncomment after uploading assets/profile-banner.png
-<img src="assets/profile-banner.png" width="100%" alt="Seniru Aluthge — Developer Portfolio Banner" /> 
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=7C3AED" width="100%" alt="" />
-
-<br/>
-
 # SENIRU ALUTHGE
 
 ### `FULL-STACK DEVELOPMENT` · `AI SYSTEMS` · `SOFTWARE ENGINEERING`
