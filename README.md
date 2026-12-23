@@ -1,14 +1,3 @@
-<!--
-  SENIRU ALUTHGE — GITHUB PROFILE README
-  Repository: senirualuthge/senirualuthge
-
-  BANNER SETUP:
-  Upload your custom banner to assets/profile-banner.png.
-  Then uncomment the banner image below.
- 
-  PROJECT SCREENSHOTS:
-  Add genuine screenshots to assets/projects/ and update the image paths.
--->
 
 <div align="center">
 
