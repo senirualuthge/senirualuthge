@@ -35,6 +35,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/activity.svg assets/languages.svg
           if ! git diff --cached --quiet; then
+            VERSION=$(date +%s)
+            sed -i -E "s#assets/(activity|languages)\.svg(\?v=[0-9]+)?#assets/\1.svg?v=${VERSION}#g" README.md
+            git add README.md
             git commit -m "chore: refresh activity overview"
             git pull --rebase origin main
             git push
