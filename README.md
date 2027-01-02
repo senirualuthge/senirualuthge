@@ -104,11 +104,11 @@ I believe the best way to learn software engineering is to build, test, debug, a
 
 <div align="center">
 
-<img width="100%" src="assets/activity.svg?v=1798784990" alt="GitHub activity overview" />
+<img width="100%" src="assets/activity.svg?v=1798857030" alt="GitHub activity overview" />
 
 <br/><br/>
 
-<img width="100%" src="assets/languages.svg?v=1798784990" alt="Language breakdown across repositories" />
+<img width="100%" src="assets/languages.svg?v=1798857030" alt="Language breakdown across repositories" />
 
 </div>
 
